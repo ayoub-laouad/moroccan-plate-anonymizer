@@ -1,0 +1,5 @@
+names:
+  0: license_plate
+path: C:\Users\ayoub\OneDrive\Bureau\Projects\moroccan_plates_detection\yolo_dataset_final
+train: images/train
+val: images/val

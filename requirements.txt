@@ -1,0 +1,18 @@
+# Fichier des dépendances pour le projet (version FastAPI)
+# À installer avec : pip install -r requirements.txt
+
+# Pour le backend API
+fastapi # Framework web léger et performant
+uvicorn[standard]   # Serveur ASGI performant
+python-multipart      # Nécessaire pour la réception de fichiers
+streamlit          # Pour l'interface utilisateur
+pillow            # Pour la gestion des images
+
+# Pour le Machine Learning
+ultralytics # Bibliothèque YOLOv8
+opencv-python-headless  # Pour la manipulation d'images
+
+# Pour la gestion des images
+numpy   # Bibliothèque pour le calcul scientifique
+pandas  # Pour la manipulation de données
+python-magic          # Optionnel, pour une meilleure détection du type MIME
